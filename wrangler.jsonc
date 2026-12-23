@@ -1,5 +1,8 @@
 {
     "name": "giscus",
     "compatibility_date": "2025-10-17",
-    "main": "index.js"
+    "main": "index.js",
+    // Disabled: no public URL. Set both to true (or revert) to re-enable.
+    "workers_dev": false,
+    "preview_urls": false
 }
